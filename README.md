@@ -1,7 +1,7 @@
 # Unsupervised Learning CAT – Deployed Models
 
 **RP Kigali College – ICT Department**
-Armand Ikirezi (26RP01866) · Mariam Nyirarukundo (26RP01395)
+Armand Ikirezi (26RP01866) 
 
 A Streamlit web app that deploys the two clustering models from the CAT:
 
