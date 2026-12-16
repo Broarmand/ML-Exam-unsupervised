@@ -210,7 +210,7 @@ def batch_section(required, template_df, predict_fn, file_name):
 def page_home():
     st.title("📊 Unsupervised Learning CAT – Deployed Models")
     st.markdown("**RP Kigali College – ICT Department**  \n"
-                "By **Armand Ikirezi** (26RP01866) and **Mariam Nyirarukundo** (26RP01395)")
+                "By **Armand Ikirezi** (26RP01866)")
     st.write("This app deploys the two clustering models built in the CAT. Choose a question in the sidebar, "
              "enter new data, and the trained K-Means model assigns it to a segment with a recommended action.")
     c1, c2 = st.columns(2)
